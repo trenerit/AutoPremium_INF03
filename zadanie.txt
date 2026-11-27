@@ -1,0 +1,22 @@
+INF.03 – Zadanie praktyczne: AutoPremium
+Czas: 90 minut. Maksymalnie 50 punktów.
+Wykonaj witrynę salonu samochodowego w HTML5, CSS3 i czystym JavaScript.
+Utwórz pliki index.html, style.css, script.js. Grafiki auto1.png–auto6.png są dostarczone.
+
+DANE (fikcyjne): plik; model; nadwozie; moc w KM; cena w zł
+auto1.png; City Compact; Hatchback; 110; 79900
+auto2.png; Elegance; Sedan; 150; 109900
+auto3.png; Family Cross; SUV; 180; 139900
+auto4.png; Sport GT; Coupe; 280; 189900
+auto5.png; Offroad X; Pickup; 220; 169900
+auto6.png; Summer Edition; Kabriolet; 200; 159900
+
+1. HTML (6 pkt): nagłówek AutoPremium, galeria z dużym zdjęciem, sześcioma miniaturami, przyciskami Poprzedni i Następny oraz licznikiem; panel parametrów, trzy pola checkbox i przycisk Oblicz cenę; sekcja ulubionych z przyciskami Dodaj do ulubionych i Wyczyść listę; stopka z numerem zdającego. Polski język, UTF-8, teksty alternatywne, zewnętrzne CSS i JS.
+2. CSS (6 pkt): Arial, tło #f1f5f9, nagłówek i stopka #172334 z białym tekstem, galeria 60% i panel 40% dostępnej szerokości, miniatury w jednym rzędzie, aktywna miniatura z niebieskim obramowaniem, przyciski #2563eb z białym tekstem, obrazy bez deformacji.
+3. Galeria (12 pkt): dane w tablicy obiektów; po uruchomieniu pierwszy samochód; kliknięcie miniatury wybiera samochód; przyciski zmieniają samochód cyklicznie w obu kierunkach; aktualizowane są zdjęcie, alt, model, licznik i obramowanie aktywnej miniatury.
+4. Parametry i kalkulator (10 pkt): przy wyborze aktualizuj nadwozie, moc i cenę bazową. Pola checkbox: klimatyzacja 3000 zł, nawigacja 2500 zł, felgi 4000 zł. Przycisk Oblicz cenę sumuje cenę bazową i zaznaczone opcje; wielokrotne kliknięcie nie kumuluje kosztów. Zmiana samochodu odznacza opcje i resetuje cenę końcową do ceny bazowej.
+5. Ulubione (10 pkt): Dodaj do ulubionych tworzy element listy z modelem i ceną bazową. Nie dodawaj duplikatów, pokaż alert przy ponownej próbie. Aktualizuj licznik. Wyczyść listę usuwa elementy i zeruje licznik. Lista początkowo pusta.
+6. Modal (6 pkt): kliknięcie dużego zdjęcia otwiera okno modalne z aktualnym zdjęciem; przycisk Zamknij ukrywa okno. Początkowo modal niewidoczny.
+
+Dodatkowe zadanie niepunktowane: zachowaj ulubione w localStorage i odtwórz po odświeżeniu strony.
+Testy: Poprzedni na pierwszym aucie pokazuje szóste; Następny na szóstym pokazuje pierwsze; wszystkie opcje dla City Compact dają 89400 zł; ponowny wybór auta resetuje opcje; dodanie tego samego auta dwa razy nie zwiększa licznika.
