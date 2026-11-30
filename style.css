@@ -26,6 +26,17 @@ aside {
     height: 100%;
 }
 
-#model {
+.model {
     text-align: center;
+}
+
+span {
+    font-size: 300%;
+    cursor: pointer;
+}
+
+.block-auto {
+    display: flex;
+   justify-content: center;
+   align-items: center;
 }

@@ -1,7 +1,3 @@
-function podmien(numberAuto) {
-    let big = document.querySelector('#big');
-    big.src = auta[numberAuto];
-    }
 
 let auta = [
     'auto1.png',
@@ -20,6 +16,44 @@ let model = [
     'Model 5',
     'Summer Edition',
 ];
+
+let prev = document.querySelector('#prev');
+let next = document.querySelector('#next');
+
+prev.addEventListener('click', prevAuto);
+next.addEventListener('click', nextAuto);
+
+var countAuto = 0;
+
+function prevAuto() {
+    if(countAuto > 0) {
+        countAuto--;
+    } else {
+        countAuto = 5;
+    }
+    podmien(countAuto);
+    console.log(countAuto);
+}
+
+function nextAuto() {
+    if(countAuto < 5) {
+        countAuto++;
+    } else {
+        countAuto = 0;
+    }
+    podmien(countAuto);
+    console.log(countAuto);
+}
+
+
+function podmien(numberAuto) {
+    let big = document.querySelector('#big');
+    big.src = auta[numberAuto];
+
+    let modelPlace = document.querySelector('.model');
+    modelPlace.innerHTML = model[numberAuto];
+    }
+
 
 let htmlAuta = '';
 
