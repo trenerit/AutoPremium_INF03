@@ -1,0 +1,28 @@
+header, footer {
+    background-color: #0d0d0d;
+    color: whitesmoke;
+    text-align: center;
+    padding: 60px;
+}
+
+.galeria {
+    display: flex;
+    height: 500px;
+    padding-bottom: 50px;
+}
+
+article {
+    width: 65%;
+    height: 100%;
+    border-right: 1px solid gray;
+}
+
+article p {
+    text-align: center;
+}
+
+aside {
+    width: 35%;
+    height: 100%;
+}
+
