@@ -8,7 +8,7 @@ header, footer {
 .galeria {
     display: flex;
     height: 500px;
-    padding-bottom: 50px;
+    padding-bottom: 90px;
 }
 
 article {
@@ -26,3 +26,6 @@ aside {
     height: 100%;
 }
 
+#model {
+    text-align: center;
+}

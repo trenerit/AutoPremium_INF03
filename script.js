@@ -12,6 +12,15 @@ let auta = [
     'auto6.png',
 ];
 
+let model = [
+    'Model 1',
+    'Model 2',
+    'Model 3',
+    'Model 4',
+    'Model 5',
+    'Summer Edition',
+];
+
 let htmlAuta = '';
 
 for(let i = 0; i <= 5; i++) {
