@@ -40,3 +40,34 @@ span {
    justify-content: center;
    align-items: center;
 }
+
+#price {
+    color: navy;
+    text-align: center;
+}
+
+.box-check {
+    margin: 30px;
+}
+
+aside button {
+    margin-left: 30px;
+    width: 60%;
+    padding: 20px;
+    background-color: navy;
+    color: whitesmoke;
+    font-size: 130%;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.box-btn {
+    text-align: center;
+}
+
+#resultCalc {
+    color: navy;
+    font-size: 300%;
+    text-align: center;
+}
