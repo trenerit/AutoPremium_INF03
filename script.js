@@ -66,6 +66,7 @@ function podmien(numberAuto) {
     priceSam.innerHTML = ceny[numberAuto];
 }
 
+// Kalkulator dodatków - strona dealer samochodów (JS).
 
 let htmlAuta = '';
 
